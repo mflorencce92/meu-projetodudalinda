@@ -1,0 +1,36 @@
+// alterando arquivo
+
+using System;
+
+// 1. (IF) solicite a idade de uma pessoa e informe se ela é maior ou menor de idade.
+//Console.WriteLine("informe sua idade");
+
+//int idade = int.Parse(Console.ReadLine());
+
+//if (idade >= 18)
+//{
+//    Console.WriteLine("Usuario maior de idade");
+//}
+//else
+//{
+//    Console.WriteLine("Usuario menor de idade");
+//}
+
+// 2. (WHILE) Crie um programa que peça números ao usuário até que ele digite 0. Ao final, exiba a soma dos números informados.
+// 3. (FOR) Crie um programa que solicite um número inteiro e exiba a tabuada desse número de 1 a 10. Utilizando o laço for.
+
+
+public class Program
+{
+    public static void Main(string[] args)
+    {
+        int numero = 2000;
+
+        while(numero!=0)
+        {
+            Console.WriteLine("Informe o numero");
+            numero = int.Parse(Console.WriteLine);
+        }   
+ 
+    }   
+}
